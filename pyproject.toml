@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rf-creditor-check"
+version = "0.1.0"
+description = "Check one saved ISO 11649 RF creditor reference offline."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = []
+keywords = ["iso11649", "creditor-reference", "mod97", "checksum", "remittance", "validator", "cli"]
+
+[project.scripts]
+rf-creditor-check = "rf_creditor_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/rf-creditor-check"
+Issues = "https://github.com/bde-labs/rf-creditor-check/issues"
+
+[tool.setuptools]
+packages = ["rf_creditor_check"]
